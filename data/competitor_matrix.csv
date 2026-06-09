@@ -1,0 +1,11 @@
+platform,segment,monthly_price_inr,free_tier,offline_download,peer_study_rooms,adaptive_revision,doubt_solving_community,mock_test_series,progress_dashboard,mobile_app_rating,content_quality_score,ui_ux_score,target_audience
+Physics Wallah,Indian Competitive Exam,299,Yes,Yes,No,No,Yes,Yes,No,4.4,4,3,JEE/NEET students
+Unacademy,Indian Competitive Exam,1499,Yes,Yes,No,No,Yes,Yes,Yes,3.8,3,3,UPSC/JEE/NEET
+BYJU's,Indian K-12 + Competitive,1200,No,Yes,No,No,No,Yes,Yes,3.2,4,4,K-12 students
+Vedantu,Indian Competitive Exam,999,Yes,Yes,No,No,Yes,Yes,No,4.1,4,3,JEE/NEET students
+Toppr,Indian K-12,799,Yes,Yes,No,No,Yes,Yes,Yes,3.9,3,3,K-12 students
+Coursera,Global Professional/College,2500,Yes,No,No,No,No,No,Yes,4.6,5,5,Working professionals/college
+Udemy,Global Skill-based,499,No,Yes,No,No,No,No,No,4.5,4,4,Skill learners
+Khan Academy,Global K-12,0,Yes,No,No,Yes,Yes,No,Yes,4.7,5,4,K-12 students
+upGrad,Indian Professional,8000,No,No,No,No,Yes,No,Yes,4.2,4,4,Working professionals
+Skillshare,Global Creative,800,No,No,No,No,No,No,No,4.0,3,4,Creative learners

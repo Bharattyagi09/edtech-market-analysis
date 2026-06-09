@@ -1,0 +1,21 @@
+respondent_id,major,year,primary_platform,secondary_platform,satisfaction_score,top_pain_point,most_wished_feature,willingness_to_pay,hours_per_week,would_switch_for_better_ux
+R01,CS,2,Unacademy,Physics Wallah,3,Content quality is inconsistent,Affordable student plans,< ₹200/month,4.9,Yes
+R02,CS,3,upGrad,Unacademy,2,Poor mobile experience,Progress dashboard across all subjects,₹200–500/month,2.4,Yes
+R03,CS,4,BYJU's,Udemy,4,Lack of mock tests for competitive exams,Personalised learning paths,₹500–1000/month,2.3,Yes
+R04,EEE,2,upGrad,Toppr,2,Too expensive for students,Community discussion forums,₹200–500/month,9.7,Yes
+R05,EEE,3,Coursera,Vedantu,3,No doubt-solving community,AI-powered doubt solving,< ₹200/month,4.0,Yes
+R06,Mechanical,4,Unacademy,Coursera,3,Interface is cluttered / hard to navigate,Adaptive revision schedules (like Anki),₹200–500/month,6.7,Yes
+R07,Chemical,2,Skillshare,Udemy,2,No peer accountability / study groups,Community discussion forums,₹500–1000/month,9.0,No
+R08,Civil,3,Unacademy,Skillshare,4,Content quality is inconsistent,Personalised learning paths,₹200–500/month,13.5,Yes
+R09,Economics,2,Skillshare,BYJU's,3,Poor offline download UX,Peer study rooms with live timers,₹200–500/month,10.6,Yes
+R10,Physics,4,Unacademy,Udemy,2,Poor offline download UX,Progress dashboard across all subjects,< ₹200/month,5.6,Yes
+R11,Pharmacy,3,Coursera,Toppr,3,No doubt-solving community,Affordable student plans,₹200–500/month,10.7,Yes
+R12,CS,2,Skillshare,Coursera,4,Lack of mock tests for competitive exams,Affordable student plans,₹500–1000/month,4.1,No
+R13,EEE,4,Udemy,Skillshare,2,Too expensive for students,Integrated mock test series,₹200–500/month,13.0,Yes
+R14,CS,3,BYJU's,Physics Wallah,3,No doubt-solving community,Progress dashboard across all subjects,< ₹200/month,5.5,Yes
+R15,Mechanical,2,Skillshare,Khan Academy,2,Too expensive for students,Community discussion forums,₹200–500/month,7.1,No
+R16,Economics,4,Coursera,Khan Academy,4,No adaptive revision / spaced repetition,Affordable student plans,₹500–1000/month,11.7,Maybe
+R17,CS,3,Udemy,Vedantu,3,Poor mobile experience,Progress dashboard across all subjects,₹200–500/month,6.7,Yes
+R18,EEE,2,upGrad,Vedantu,2,Poor offline download UX,Peer study rooms with live timers,< ₹200/month,13.2,Yes
+R19,Chemical,3,Coursera,Vedantu,3,Poor mobile experience,Adaptive revision schedules (like Anki),₹200–500/month,7.0,Maybe
+R20,Physics,4,Vedantu,Skillshare,4,Content quality is inconsistent,Gamification / streaks,₹500–1000/month,13.2,Yes
